@@ -1,0 +1,2 @@
+EXISTING_USER_EMAIL = "surovtsev_28@gmail.com"
+EXISTING_USER_PASSWORD = "i38Km9d3"
